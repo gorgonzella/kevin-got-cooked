@@ -22,5 +22,6 @@ def validation_manuelle(monkeypatch):
     def charger(*a, **k):
         conf = vraie(*a, **k)
         conf["validation"]["automatique"] = False
+        conf["publication"].pop("youtube_creneaux", None)          # testé à part (test_morceaux.py)
         return conf
     monkeypatch.setattr(robot.config, "charger_config", charger)

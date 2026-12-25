@@ -13,7 +13,7 @@ cadence:
   fuseau: "Europe/Paris"
   jours_avance: 7                  # une semaine d avance (demande de Chahine, 20/11)
   avance_min_heures: 3             # jamais d'envoi pour un créneau qui commence dans moins de 3 h
-  creneaux: ["01:00", "21:00"]     # 19 h et 15 h à New York (pics US, étude du 20/11 ; avancer d 1 h en mars quand les US changent d heure avant l Europe)
+  creneaux: ["01:00", "21:00"]     # 19 h et 15 h à New York (revérifié le 25/12 sur 264 Shorts de la niche + étude Buffer ; avancer d 1 h en mars quand les US changent d heure avant l Europe)
   marge_minutes: 30
 
 validation:
@@ -24,6 +24,7 @@ validation:
 
 publication:
   plateformes: ["tiktok", "youtube", "instagram"]
+  youtube_creneaux: ["01:00"]      # YouTube n accepte qu une vidéo par jour via Buffer (vu sur Crossover) : on garde le meilleur créneau
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
   limite_file_par_canal: 10
   contenu_ia: false                # jeu dessiné par du code, pas de contenu IA
