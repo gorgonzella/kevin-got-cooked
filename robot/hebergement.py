@@ -96,7 +96,7 @@ class HebergeurGitHub:
                 self.supprimer(asset["id"])
         rel = self.release()
         rep = self._req("POST", f"{UPLOAD}/repos/{self.depot}/releases/{rel['id']}/assets",
-                        params={"name": nom}, data=chemin.read_bytes(), timeout=600,
+                        params={"name": nom}, data=chemin.read_bytes(), timeout=1800,
                         headers={"Content-Type": "video/mp4" if nom.endswith(".mp4") else "application/octet-stream"})
         asset = rep.json()
         log.info("Vidéo hébergée : %s (%.1f Mo)", nom, taille / 1e6)
