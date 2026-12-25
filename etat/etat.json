@@ -41,6 +41,40 @@
    "titre": "There's a fly on his nose 💀 #shorts",
    "valide_le": "2026-12-25T21:29:42.818163+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP004.mp4"
+  },
+  "EP005": {
+   "creneau": "2026-12-27T00:00:00+00:00",
+   "creneau_prevu": "2026-12-27T00:00:00+00:00",
+   "envoye_le": "2026-12-25T21:37:17.686112+00:00",
+   "message_id": 12,
+   "meta": {
+    "hashtags": [],
+    "id": "EP005",
+    "legende": "He could have called an electrician. He called himself.\n4 fails later… 💀\n\nWhich fail hurt the most? Give me the number 👇\n\nNew Kevin disaster every day. Follow for more bad decisions.\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0\n\n#funny #meme #gaming #fail #animation",
+    "miniature_s": 8.5,
+    "test": false,
+    "titre": "Do not hire Kevin as an electrician 💀 #shorts",
+    "youtube_description": "He could have called an electrician. He called himself.\n4 fails later… 💀\n\nWhich fail hurt the most? Give me the number 👇\n\nNew Kevin disaster every day. Follow for more bad decisions.\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\n#shorts #funny #meme #gaming #fail #animation"
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2ee2119150bd720a697ef4",
+     "message": "programmé pour 2026-12-27T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ee20f3b7750b7eab75fc8",
+     "message": "programmé pour 2026-12-27T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2ee21073b72b98a4d803f9",
+     "message": "programmé pour 2026-12-27T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Do not hire Kevin as an electrician 💀 #shorts",
+   "valide_le": "2026-12-25T21:37:17.686161+00:00",
+   "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP005.mp4"
   }
  },
  "offset": 0,
