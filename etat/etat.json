@@ -1,1 +1,16 @@
-{}
+{
+ "alertes": {
+  "stock-bas": "2026-12-25T20:39:31.512780+00:00"
+ },
+ "correctif_instagram": 1,
+ "diag_telegram": {
+  "clics_recus": 1,
+  "mode": "réceptionniste"
+ },
+ "episodes": {},
+ "offset": 0,
+ "pause": false,
+ "relais_a_confirmer": [
+  185303698
+ ]
+}
