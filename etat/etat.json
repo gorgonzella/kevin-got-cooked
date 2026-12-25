@@ -75,6 +75,39 @@
    "titre": "Do not hire Kevin as an electrician 💀 #shorts",
    "valide_le": "2026-12-25T21:37:17.686161+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP005.mp4"
+  },
+  "EP006": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-27T20:00:00+00:00",
+   "creneau_prevu": "2026-12-27T20:00:00+00:00",
+   "envoye_le": "2026-12-25T21:39:55.458785+00:00",
+   "message_id": 17,
+   "meta": {
+    "hashtags": [],
+    "id": "EP006",
+    "legende": "Autocorrect has one goal: ending Kevin's career.\n4 fails later… 💀\n\nTag the friend who is 100% Kevin 😭\n\nKevin gets cooked every day. Follow to watch him suffer.\n\nMusic: \"Comic Plodding\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0\n\n#funny #meme #gaming #fail #animation",
+    "miniature_s": 15.0,
+    "test": false,
+    "titre": "Do NOT send that to your boss 💀 #shorts",
+    "youtube_description": "Autocorrect has one goal: ending Kevin's career.\n4 fails later… 💀\n\nTag the friend who is 100% Kevin 😭\n\nKevin gets cooked every day. Follow to watch him suffer.\n\nMusic: \"Comic Plodding\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\n#shorts #funny #meme #gaming #fail #animation"
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2ee2ae73b72b98a4d82ac1",
+     "message": "programmé pour 2026-12-27T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ee2ad9150bd720a69bbb8",
+     "message": "programmé pour 2026-12-27T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Do NOT send that to your boss 💀 #shorts",
+   "valide_le": "2026-12-25T21:39:55.458821+00:00",
+   "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP006.mp4"
   }
  },
  "offset": 0,
