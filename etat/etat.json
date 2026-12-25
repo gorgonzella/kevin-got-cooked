@@ -7,7 +7,42 @@
   "clics_recus": 0,
   "mode": "réceptionniste"
  },
- "episodes": {},
+ "episodes": {
+  "EP004": {
+   "creneau": "2026-12-26T20:00:00+00:00",
+   "creneau_prevu": "2026-12-26T20:00:00+00:00",
+   "envoye_le": "2026-12-25T21:29:42.818131+00:00",
+   "message_id": 7,
+   "meta": {
+    "hashtags": [],
+    "id": "EP004",
+    "legende": "One fly. One hand. One face in the way.\n4 fails later… 💀\n\nDescribe Kevin in one word 👇\n\nKevin gets cooked every day. Follow to watch him suffer.\n\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0\n\n#funny #meme #gaming #fail #animation",
+    "miniature_s": 19.6,
+    "test": false,
+    "titre": "There's a fly on his nose 💀 #shorts",
+    "youtube_description": "One fly. One hand. One face in the way.\n4 fails later… 💀\n\nDescribe Kevin in one word 👇\n\nKevin gets cooked every day. Follow to watch him suffer.\n\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\n#shorts #funny #meme #gaming #fail #animation"
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2ee04a9150bd720a68bbe7",
+     "message": "programmé pour 2026-12-26T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ee049b240e18b87ab3039",
+     "message": "programmé pour 2026-12-26T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2ee0493b7750b7eab6c328",
+     "message": "programmé pour 2026-12-26T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "There's a fly on his nose 💀 #shorts",
+   "valide_le": "2026-12-25T21:29:42.818163+00:00",
+   "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP004.mp4"
+  }
+ },
  "offset": 0,
  "pause": false,
  "relais_a_confirmer": []
