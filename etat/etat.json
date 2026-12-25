@@ -108,6 +108,73 @@
    "titre": "Do NOT send that to your boss 💀 #shorts",
    "valide_le": "2026-12-25T21:39:55.458821+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP006.mp4"
+  },
+  "EP007": {
+   "creneau": "2026-12-28T00:00:00+00:00",
+   "creneau_prevu": "2026-12-28T00:00:00+00:00",
+   "envoye_le": "2026-12-25T21:50:02.319461+00:00",
+   "message_id": 22,
+   "meta": {
+    "hashtags": [],
+    "id": "EP007",
+    "legende": "Doctor said: \"count sheep to fall asleep.\" Real ones hurt.\n3 fails later, still no brain cells 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#funny #fail #animation #memesdaily #funnymemes\n\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0",
+    "miniature_s": 10.9,
+    "test": false,
+    "titre": "The sheep was real 💀 #shorts",
+    "youtube_description": "Doctor said: \"count sheep to fall asleep.\" Real ones hurt.\n3 fails later, still no brain cells 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #memesdaily #funnymemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2ee50f9150bd720a6a55dd",
+     "message": "programmé pour 2026-12-28T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ee50e20526577bb83779e",
+     "message": "programmé pour 2026-12-28T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2ee50e3b7750b7eab82a5d",
+     "message": "programmé pour 2026-12-28T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "The sheep was real 💀 #shorts",
+   "valide_le": "2026-12-25T21:50:02.319496+00:00",
+   "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP007.mp4"
+  },
+  "EP009": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-28T20:00:00+00:00",
+   "creneau_prevu": "2026-12-28T20:00:00+00:00",
+   "envoye_le": "2026-12-25T21:50:04.610505+00:00",
+   "message_id": 25,
+   "meta": {
+    "hashtags": [],
+    "id": "EP009",
+    "legende": "Footsteps in the hallway. You have one second.\n4 fails later, still no brain cells 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#funny #fail #animation #mobilegames #gamingcommunity\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0",
+    "miniature_s": 16.7,
+    "test": false,
+    "titre": "Homework speedrun 💀 #shorts",
+    "youtube_description": "Footsteps in the hallway. You have one second.\n4 fails later, still no brain cells 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #mobilegames #gamingcommunity\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2ee511b240e18b87acb53b",
+     "message": "programmé pour 2026-12-28T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ee5101190b2fe84c234b6",
+     "message": "programmé pour 2026-12-28T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Homework speedrun 💀 #shorts",
+   "valide_le": "2026-12-25T21:50:04.610546+00:00",
+   "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP009.mp4"
   }
  },
  "offset": 0,
