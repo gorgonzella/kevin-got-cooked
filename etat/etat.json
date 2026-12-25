@@ -175,6 +175,40 @@
    "titre": "Homework speedrun 💀 #shorts",
    "valide_le": "2026-12-25T21:50:04.610546+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP009.mp4"
+  },
+  "EP010": {
+   "creneau": "2026-12-29T00:00:00+00:00",
+   "creneau_prevu": "2026-12-29T00:00:00+00:00",
+   "envoye_le": "2026-12-25T22:00:11.386081+00:00",
+   "message_id": 31,
+   "meta": {
+    "hashtags": [],
+    "id": "EP010",
+    "legende": "Whoever plays the game in the ads has to be stopped.\nHe failed 4 times. 4. 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#funny #fail #animation #gamingmemes #funnyvideos\n\nMusic: \"Quirky Dog\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0",
+    "miniature_s": 15.6,
+    "test": false,
+    "titre": "Why would you pick the BEES 💀 #shorts",
+    "youtube_description": "Whoever plays the game in the ads has to be stopped.\nHe failed 4 times. 4. 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#shorts #funny #fail #animation #gamingmemes #funnyvideos\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Quirky Dog\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2ee77d1190b2fe84c2f719",
+     "message": "programmé pour 2026-12-29T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ee7703b7750b7eab8e793",
+     "message": "programmé pour 2026-12-29T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2ee77c2b0a871074fd82da",
+     "message": "programmé pour 2026-12-29T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Why would you pick the BEES 💀 #shorts",
+   "valide_le": "2026-12-25T22:00:11.386115+00:00",
+   "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP010.mp4"
   }
  },
  "offset": 0,
