@@ -244,6 +244,7 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP011.mp4"
   },
   "EP012": {
+   "creneau": "2026-12-30T00:00:00+00:00",
    "creneau_prevu": "2026-12-30T00:00:00+00:00",
    "envoye_le": "2026-12-25T22:10:18.939073+00:00",
    "message_id": 39,
@@ -256,8 +257,21 @@
     "titre": "Only 1% can pass this level 💀 #shorts",
     "youtube_description": "You've seen this ad 4,000 times. Here's how it really ends.\n3 fails and he still blames the game 😭\n\nTag the friend who is 100% Kevin 😭\n\n#shorts #funny #fail #animation #gameplay #memesdaily\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b2f05c7b240e18b87b7c183",
+     "message": "programmé pour 2026-12-30T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2f05c6b240e18b87b7c182",
+     "message": "programmé pour 2026-12-30T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2f05c72b0a871074079b27",
+     "message": "programmé pour 2026-12-30T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Only 1% can pass this level 💀 #shorts",
    "valide_le": "2026-12-25T22:10:18.939108+00:00",
