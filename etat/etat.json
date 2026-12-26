@@ -282,6 +282,10 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP012.mp4"
   },
   "EP013": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-30T20:00:00+00:00",
    "creneau_prevu": "2026-12-30T20:00:00+00:00",
    "envoye_le": "2026-12-25T22:10:20.880218+00:00",
    "message_id": 42,
@@ -294,8 +298,17 @@
     "titre": "He pressed it. Of course he did 💀 #shorts",
     "youtube_description": "Tell a human not to press a button. Watch what happens.\n4 fails. Zero lessons learned 💀\n\nWhat should Kevin lose to next? The dumbest idea gets made 👇\n\n#shorts #funny #fail #animation #cartoon #lol\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Amazing Plan\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b301f01eecc05c0d3a7352d",
+     "message": "programmé pour 2026-12-30T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b301f0008ffecf39e9cf232",
+     "message": "programmé pour 2026-12-30T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "He pressed it. Of course he did 💀 #shorts",
    "valide_le": "2026-12-25T22:10:20.880247+00:00",
