@@ -7,8 +7,18 @@
   "file-instagram": "2026-12-27T03:50:41.177009+00:00",
   "file-tiktok": "2026-12-27T03:50:40.893799+00:00",
   "pub-EP023-youtube": "2026-12-27T03:50:39.969793+00:00",
+  "pub-EP025-instagram": "2026-12-27T09:23:37.863325+00:00",
+  "pub-EP025-tiktok": "2026-12-27T09:21:37.405489+00:00",
   "pub-EP025-youtube": "2026-12-27T03:50:42.216143+00:00",
+  "pub-EP026-instagram": "2026-12-27T09:27:39.026121+00:00",
+  "pub-EP026-tiktok": "2026-12-27T09:25:38.521591+00:00",
+  "pub-EP027-instagram": "2026-12-27T09:31:39.996414+00:00",
+  "pub-EP027-tiktok": "2026-12-27T09:29:39.510214+00:00",
   "pub-EP027-youtube": "2026-12-27T03:50:43.492492+00:00",
+  "pub-EP028-instagram": "2026-12-27T09:35:41.026534+00:00",
+  "pub-EP028-tiktok": "2026-12-27T09:33:40.527640+00:00",
+  "pub-EP029-instagram": "2026-12-27T09:39:42.048158+00:00",
+  "pub-EP029-tiktok": "2026-12-27T09:37:41.536612+00:00",
   "pub-EP029-youtube": "2026-12-27T03:50:44.670151+00:00",
   "stock-bas": "2026-12-27T03:48:17.286706+00:00"
  },
@@ -533,6 +543,8 @@
    },
    "programme": {},
    "refus": {
+    "instagram": 0,
+    "tiktok": 0,
     "youtube": 3
    },
    "statut": "valide",
@@ -559,6 +571,10 @@
     "youtube_description": "Knock first. Then count your fingers.\nHe failed 3 times. 3. 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#shorts #funny #fail #animation #mobilegames #lol\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Comic Plodding\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
+   "refus": {
+    "instagram": 0,
+    "tiktok": 0
+   },
    "statut": "valide",
    "test": false,
    "titre": "The door is hungry 💀 #shorts",
@@ -584,6 +600,8 @@
    },
    "programme": {},
    "refus": {
+    "instagram": 0,
+    "tiktok": 0,
     "youtube": 3
    },
    "statut": "valide",
@@ -610,6 +628,10 @@
     "youtube_description": "$9 ice cream. One seagull with no morals.\n3 fails and he still blames the game 😭\n\nDescribe Kevin in one word 👇\n\n#shorts #funny #fail #animation #gamingmemes #funnyvideos\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
+   "refus": {
+    "instagram": 0,
+    "tiktok": 0
+   },
    "statut": "valide",
    "test": false,
    "titre": "The seagull wants your ice cream 💀 #shorts",
@@ -635,6 +657,8 @@
    },
    "programme": {},
    "refus": {
+    "instagram": 0,
+    "tiktok": 0,
     "youtube": 3
    },
    "statut": "valide",
