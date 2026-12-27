@@ -1,5 +1,11 @@
 {
  "alertes": {
+  "file-instagram": "2026-12-27T03:50:41.177009+00:00",
+  "file-tiktok": "2026-12-27T03:50:40.893799+00:00",
+  "pub-EP023-youtube": "2026-12-27T03:50:39.969793+00:00",
+  "pub-EP025-youtube": "2026-12-27T03:50:42.216143+00:00",
+  "pub-EP027-youtube": "2026-12-27T03:50:43.492492+00:00",
+  "pub-EP029-youtube": "2026-12-27T03:50:44.670151+00:00",
   "stock-bas": "2026-12-27T03:48:17.286706+00:00"
  },
  "correctif_instagram": 1,
@@ -417,8 +423,8 @@
    },
    "creneau": "2026-12-27T20:00:00+00:00",
    "creneau_prevu": "2026-12-27T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:48:57.871349+00:00",
-   "message_id": 79,
+   "envoye_le": "2026-12-27T03:50:07.569178+00:00",
+   "message_id": 133,
    "meta": {
     "hashtags": [],
     "id": "EP022",
@@ -430,25 +436,25 @@
    },
    "programme": {
     "instagram": {
-     "id": "6b308ac4c0bef71c690ac062",
+     "id": "6b308b0e3b7750b7ea4998d5",
      "message": "programmé pour 2026-12-27T20:00:00.000Z"
     },
     "tiktok": {
-     "id": "6b308ac46a8dfd2bf7843e05",
+     "id": "6b308b0d08ffecf39ec1d0e6",
      "message": "programmé pour 2026-12-27T20:00:00.000Z"
     }
    },
    "statut": "programme",
    "test": false,
    "titre": "Way too much toothpaste 💀 #shorts",
-   "valide_le": "2026-12-27T03:48:57.871383+00:00",
+   "valide_le": "2026-12-27T03:50:07.569207+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP022.mp4"
   },
   "EP023": {
    "creneau": "2026-12-28T00:00:00+00:00",
    "creneau_prevu": "2026-12-28T00:00:00+00:00",
-   "envoye_le": "2026-12-27T03:48:59.924225+00:00",
-   "message_id": 82,
+   "envoye_le": "2026-12-27T03:50:10.325362+00:00",
+   "message_id": 136,
    "meta": {
     "hashtags": [],
     "id": "EP023",
@@ -460,22 +466,21 @@
    },
    "programme": {
     "instagram": {
-     "id": "6b308ac6b240e18b873cbbfe",
+     "id": "6b308b1008ffecf39ec1d460",
      "message": "programmé pour 2026-12-28T00:00:00.000Z"
     },
     "tiktok": {
-     "id": "6b308ac537f76de5f0c03990",
-     "message": "programmé pour 2026-12-28T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b308ac637f76de5f0c03992",
+     "id": "6b308b0f3b7750b7ea49992c",
      "message": "programmé pour 2026-12-28T00:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "He chopped the wrong thing 💀 #shorts",
-   "valide_le": "2026-12-27T03:48:59.924260+00:00",
+   "valide_le": "2026-12-27T03:50:10.325392+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP023.mp4"
   },
   "EP024": {
@@ -484,8 +489,8 @@
    },
    "creneau": "2026-12-28T20:00:00+00:00",
    "creneau_prevu": "2026-12-28T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:01.749023+00:00",
-   "message_id": 85,
+   "envoye_le": "2026-12-27T03:50:12.620112+00:00",
+   "message_id": 139,
    "meta": {
     "hashtags": [],
     "id": "EP024",
@@ -495,27 +500,18 @@
     "titre": "Kevin forgot how parachutes work 💀 #shorts",
     "youtube_description": "Too early is bad. Too late is worse.\nBro failed THIS 2 times 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #gamingmemes #cartoon\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b308ac8b240e18b873cbc01",
-     "message": "programmé pour 2026-12-28T20:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b308ac7c0bef71c690ac066",
-     "message": "programmé pour 2026-12-28T20:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "valide",
    "test": false,
    "titre": "Kevin forgot how parachutes work 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:01.749054+00:00",
+   "valide_le": "2026-12-27T03:50:12.620139+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP024.mp4"
   },
   "EP025": {
    "creneau": "2026-12-29T00:00:00+00:00",
    "creneau_prevu": "2026-12-29T00:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:03.610004+00:00",
-   "message_id": 88,
+   "envoye_le": "2026-12-27T03:50:14.854377+00:00",
+   "message_id": 142,
    "meta": {
     "hashtags": [],
     "id": "EP025",
@@ -525,24 +521,14 @@
     "titre": "Wrong tooth, doctor 💀 #shorts",
     "youtube_description": "There's only one rotten tooth. ONE.\n3 fails later, still no brain cells 💀\n\nHot take: Kevin deserves it every single time. Change my mind 👇\n\n#shorts #funny #fail #animation #humor #funnymemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b308ac908ffecf39ec1c469",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b308ac8b240e18b873cbc02",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b308ac9c0bef71c690ac069",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    }
+   "programme": {},
+   "refus": {
+    "youtube": 1
    },
-   "statut": "programme",
+   "statut": "valide",
    "test": false,
    "titre": "Wrong tooth, doctor 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:03.610032+00:00",
+   "valide_le": "2026-12-27T03:50:14.854407+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP025.mp4"
   },
   "EP026": {
@@ -551,8 +537,8 @@
    },
    "creneau": "2026-12-29T20:00:00+00:00",
    "creneau_prevu": "2026-12-29T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:05.315936+00:00",
-   "message_id": 91,
+   "envoye_le": "2026-12-27T03:50:16.784885+00:00",
+   "message_id": 145,
    "meta": {
     "hashtags": [],
     "id": "EP026",
@@ -562,27 +548,18 @@
     "titre": "The door is hungry 💀 #shorts",
     "youtube_description": "Knock first. Then count your fingers.\nHe failed 3 times. 3. 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#shorts #funny #fail #animation #mobilegames #lol\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Comic Plodding\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b308acb08ffecf39ec1c46b",
-     "message": "programmé pour 2026-12-29T20:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b308aca6a8dfd2bf7843e16",
-     "message": "programmé pour 2026-12-29T20:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "valide",
    "test": false,
    "titre": "The door is hungry 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:05.315969+00:00",
+   "valide_le": "2026-12-27T03:50:16.784915+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP026.mp4"
   },
   "EP027": {
    "creneau": "2026-12-30T00:00:00+00:00",
    "creneau_prevu": "2026-12-30T00:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:07.020074+00:00",
-   "message_id": 94,
+   "envoye_le": "2026-12-27T03:50:18.888645+00:00",
+   "message_id": 148,
    "meta": {
     "hashtags": [],
     "id": "EP027",
@@ -592,24 +569,14 @@
     "titre": "Car wash without a car 💀 #shorts",
     "youtube_description": "$6 for a shower with foam, wax and hot air. Genius.\n3 fails. Zero lessons learned 💀\n\nWhat's the dumbest way you ever got hurt? No judgment 😭\n\n#shorts #funny #fail #animation #gameplay #gamingcommunity\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b308acdeecc05c0d3cc59a6",
-     "message": "programmé pour 2026-12-30T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b308acb37f76de5f0c03c21",
-     "message": "programmé pour 2026-12-30T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b308acc3b7750b7ea498379",
-     "message": "programmé pour 2026-12-30T00:00:00.000Z"
-    }
+   "programme": {},
+   "refus": {
+    "youtube": 1
    },
-   "statut": "programme",
+   "statut": "valide",
    "test": false,
    "titre": "Car wash without a car 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:07.020104+00:00",
+   "valide_le": "2026-12-27T03:50:18.888677+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP027.mp4"
   },
   "EP028": {
@@ -618,8 +585,8 @@
    },
    "creneau": "2026-12-30T20:00:00+00:00",
    "creneau_prevu": "2026-12-30T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:08.648722+00:00",
-   "message_id": 97,
+   "envoye_le": "2026-12-27T03:50:20.557172+00:00",
+   "message_id": 151,
    "meta": {
     "hashtags": [],
     "id": "EP028",
@@ -629,27 +596,18 @@
     "titre": "The seagull wants your ice cream 💀 #shorts",
     "youtube_description": "$9 ice cream. One seagull with no morals.\n3 fails and he still blames the game 😭\n\nDescribe Kevin in one word 👇\n\n#shorts #funny #fail #animation #gamingmemes #funnyvideos\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b308ace37f76de5f0c03c25",
-     "message": "programmé pour 2026-12-30T20:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b308acec0bef71c690ac228",
-     "message": "programmé pour 2026-12-30T20:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "valide",
    "test": false,
    "titre": "The seagull wants your ice cream 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:08.648751+00:00",
+   "valide_le": "2026-12-27T03:50:20.557198+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP028.mp4"
   },
   "EP029": {
    "creneau": "2026-12-31T00:00:00+00:00",
    "creneau_prevu": "2026-12-31T00:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:10.244679+00:00",
-   "message_id": 100,
+   "envoye_le": "2026-12-27T03:50:22.251715+00:00",
+   "message_id": 154,
    "meta": {
     "hashtags": [],
     "id": "EP029",
@@ -659,30 +617,20 @@
     "titre": "She crawled out of the TV 💀 #shorts",
     "youtube_description": "Seven days? She came in seven seconds.\n3 fails later, still no brain cells 💀\n\nWhich fail hurt the most? Give me the number 👇\n\n#shorts #funny #fail #animation #memesdaily #humor\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b308ad06a8dfd2bf7843ef1",
-     "message": "programmé pour 2026-12-31T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b308acf08ffecf39ec1c792",
-     "message": "programmé pour 2026-12-31T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b308acf08ffecf39ec1c793",
-     "message": "programmé pour 2026-12-31T00:00:00.000Z"
-    }
+   "programme": {},
+   "refus": {
+    "youtube": 1
    },
-   "statut": "programme",
+   "statut": "valide",
    "test": false,
    "titre": "She crawled out of the TV 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:10.244709+00:00",
+   "valide_le": "2026-12-27T03:50:22.251743+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP029.mp4"
   },
   "EP030": {
    "creneau_prevu": "2026-12-31T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:12.039023+00:00",
-   "message_id": 103,
+   "envoye_le": "2026-12-27T03:50:24.086655+00:00",
+   "message_id": 157,
    "meta": {
     "hashtags": [],
     "id": "EP030",
@@ -696,13 +644,13 @@
    "statut": "valide",
    "test": false,
    "titre": "Do NOT open that can 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:12.039052+00:00",
+   "valide_le": "2026-12-27T03:50:24.086683+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP030.mp4"
   },
   "EP031": {
    "creneau_prevu": "2027-01-01T00:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:13.684716+00:00",
-   "message_id": 106,
+   "envoye_le": "2026-12-27T03:50:25.930391+00:00",
+   "message_id": 160,
    "meta": {
     "hashtags": [],
     "id": "EP031",
@@ -716,13 +664,13 @@
    "statut": "valide",
    "test": false,
    "titre": "Romantic dinner with a goat 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:13.684746+00:00",
+   "valide_le": "2026-12-27T03:50:25.930417+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP031.mp4"
   },
   "EP032": {
    "creneau_prevu": "2027-01-01T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:15.460447+00:00",
-   "message_id": 109,
+   "envoye_le": "2026-12-27T03:50:28.231278+00:00",
+   "message_id": 163,
    "meta": {
     "hashtags": [],
     "id": "EP032",
@@ -736,13 +684,13 @@
    "statut": "valide",
    "test": false,
    "titre": "Count your toes, Kevin 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:15.460479+00:00",
+   "valide_le": "2026-12-27T03:50:28.231310+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP032.mp4"
   },
   "EP033": {
    "creneau_prevu": "2027-01-02T00:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:17.089946+00:00",
-   "message_id": 112,
+   "envoye_le": "2026-12-27T03:50:30.192019+00:00",
+   "message_id": 166,
    "meta": {
     "hashtags": [],
     "id": "EP033",
@@ -756,13 +704,13 @@
    "statut": "valide",
    "test": false,
    "titre": "He pushed a penguin 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:17.089978+00:00",
+   "valide_le": "2026-12-27T03:50:30.192047+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP033.mp4"
   },
   "EP034": {
    "creneau_prevu": "2027-01-02T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:18.883035+00:00",
-   "message_id": 115,
+   "envoye_le": "2026-12-27T03:50:32.089755+00:00",
+   "message_id": 169,
    "meta": {
     "hashtags": [],
     "id": "EP034",
@@ -776,13 +724,13 @@
    "statut": "valide",
    "test": false,
    "titre": "Save the last 3 hairs 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:18.883066+00:00",
+   "valide_le": "2026-12-27T03:50:32.089788+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP034.mp4"
   },
   "EP035": {
    "creneau_prevu": "2027-01-03T00:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:20.770307+00:00",
-   "message_id": 118,
+   "envoye_le": "2026-12-27T03:50:33.904121+00:00",
+   "message_id": 172,
    "meta": {
     "hashtags": [],
     "id": "EP035",
@@ -796,13 +744,13 @@
    "statut": "valide",
    "test": false,
    "titre": "Hot potato, but it is a bomb 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:20.770339+00:00",
+   "valide_le": "2026-12-27T03:50:33.904147+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP035.mp4"
   },
   "EP036": {
    "creneau_prevu": "2027-01-03T20:00:00+00:00",
-   "envoye_le": "2026-12-27T03:49:22.790530+00:00",
-   "message_id": 121,
+   "envoye_le": "2026-12-27T03:50:35.570232+00:00",
+   "message_id": 175,
    "meta": {
     "hashtags": [],
     "id": "EP036",
@@ -816,7 +764,7 @@
    "statut": "valide",
    "test": false,
    "titre": "5 more minutes 💀 #shorts",
-   "valide_le": "2026-12-27T03:49:22.790560+00:00",
+   "valide_le": "2026-12-27T03:50:35.570259+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP036.mp4"
   }
  },
