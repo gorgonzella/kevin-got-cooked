@@ -4,8 +4,8 @@
   "abandon-EP025-youtube": "2026-12-27T04:09:41.014980+00:00",
   "abandon-EP027-youtube": "2026-12-27T04:09:42.636228+00:00",
   "abandon-EP029-youtube": "2026-12-27T04:09:44.231062+00:00",
-  "file-instagram": "2026-12-27T03:50:41.177009+00:00",
-  "file-tiktok": "2026-12-27T03:50:40.893799+00:00",
+  "file-instagram": "2026-12-27T20:35:49.933268+00:00",
+  "file-tiktok": "2026-12-27T20:35:49.551396+00:00",
   "pub-EP023-youtube": "2026-12-27T03:50:39.969793+00:00",
   "pub-EP024-instagram": "2026-12-27T10:18:18.383969+00:00",
   "pub-EP024-tiktok": "2026-12-27T10:14:17.903859+00:00",
@@ -577,12 +577,21 @@
     "titre": "The door is hungry 💀 #shorts",
     "youtube_description": "Knock first. Then count your fingers.\nHe failed 3 times. 3. 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#shorts #funny #fail #animation #mobilegames #lol\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Comic Plodding\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b3176a1cd21efd262ba5bfc",
+     "message": "programmé pour 2026-12-29T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3176a04276e63d63b13f9e",
+     "message": "programmé pour 2026-12-29T20:00:00.000Z"
+    }
+   },
    "refus": {
     "instagram": 0,
     "tiktok": 0
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The door is hungry 💀 #shorts",
    "valide_le": "2026-12-27T03:50:16.784915+00:00",
@@ -605,13 +614,22 @@
     "titre": "Car wash without a car 💀 #shorts",
     "youtube_description": "$6 for a shower with foam, wax and hot air. Genius.\n3 fails. Zero lessons learned 💀\n\nWhat's the dumbest way you ever got hurt? No judgment 😭\n\n#shorts #funny #fail #animation #gameplay #gamingcommunity\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b3176a465381f754b5bece4",
+     "message": "programmé pour 2026-12-30T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3176a37b4f623d929916d2",
+     "message": "programmé pour 2026-12-30T00:00:00.000Z"
+    }
+   },
    "refus": {
     "instagram": 0,
     "tiktok": 0,
     "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Car wash without a car 💀 #shorts",
    "valide_le": "2026-12-27T03:50:18.888677+00:00",
@@ -675,6 +693,10 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP029.mp4"
   },
   "EP030": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-31T20:00:00+00:00",
    "creneau_prevu": "2026-12-31T20:00:00+00:00",
    "envoye_le": "2026-12-27T03:50:24.086655+00:00",
    "message_id": 157,
