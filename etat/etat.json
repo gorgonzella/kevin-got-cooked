@@ -319,6 +319,7 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP013.mp4"
   },
   "EP014": {
+   "creneau": "2026-12-31T00:00:00+00:00",
    "creneau_prevu": "2026-12-31T00:00:00+00:00",
    "envoye_le": "2026-12-25T22:10:22.554476+00:00",
    "message_id": 45,
@@ -331,8 +332,21 @@
     "titre": "Lava or ice age 💀 #shorts",
     "youtube_description": "One millimeter to the left: Antarctica.\nHe failed 4 times. 4. 💀\n\nHot take: Kevin deserves it every single time. Change my mind 👇\n\n#shorts #funny #fail #animation #gamingcommunity #gamingmemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Merry Go\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b30574237f76de5f0b00fc8",
+     "message": "programmé pour 2026-12-31T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b305741b240e18b872ccef9",
+     "message": "programmé pour 2026-12-31T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b30574137f76de5f0b00fc7",
+     "message": "programmé pour 2026-12-31T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Lava or ice age 💀 #shorts",
    "valide_le": "2026-12-25T22:10:22.554505+00:00",
