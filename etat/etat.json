@@ -20,7 +20,8 @@
   "pub-EP029-instagram": "2026-12-27T09:39:42.048158+00:00",
   "pub-EP029-tiktok": "2026-12-27T09:37:41.536612+00:00",
   "pub-EP029-youtube": "2026-12-27T03:50:44.670151+00:00",
-  "stock-bas": "2026-12-27T03:48:17.286706+00:00"
+  "stock-bas": "2026-12-27T03:48:17.286706+00:00",
+  "story-EP022": "2026-12-27T17:16:45.884036+00:00"
  },
  "correctif_instagram": 1,
  "diag_telegram": {
@@ -459,6 +460,7 @@
     }
    },
    "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Way too much toothpaste 💀 #shorts",
    "valide_le": "2026-12-27T03:50:07.569207+00:00",
