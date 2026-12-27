@@ -1,6 +1,6 @@
 {
  "alertes": {
-  "stock-bas": "2026-12-25T20:39:31.512780+00:00"
+  "stock-bas": "2026-12-27T03:48:17.286706+00:00"
  },
  "correctif_instagram": 1,
  "diag_telegram": {
@@ -88,8 +88,8 @@
    "abandon": {
     "youtube": true
    },
-   "creneau": "2026-12-27T20:00:00+00:00",
-   "creneau_prevu": "2026-12-27T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T21:39:55.458785+00:00",
    "message_id": 17,
    "meta": {
@@ -101,25 +101,16 @@
     "titre": "Do NOT send that to your boss 💀 #shorts",
     "youtube_description": "Autocorrect has one goal: ending Kevin's career.\n4 fails later… 💀\n\nTag the friend who is 100% Kevin 😭\n\nKevin gets cooked every day. Follow to watch him suffer.\n\nMusic: \"Comic Plodding\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\n#shorts #funny #meme #gaming #fail #animation"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2ee2ae73b72b98a4d82ac1",
-     "message": "programmé pour 2026-12-27T20:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2ee2ad9150bd720a69bbb8",
-     "message": "programmé pour 2026-12-27T20:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "Do NOT send that to your boss 💀 #shorts",
    "valide_le": "2026-12-25T21:39:55.458821+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP006.mp4"
   },
   "EP007": {
-   "creneau": "2026-12-28T00:00:00+00:00",
-   "creneau_prevu": "2026-12-28T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T21:50:02.319461+00:00",
    "message_id": 22,
    "meta": {
@@ -131,21 +122,8 @@
     "titre": "The sheep was real 💀 #shorts",
     "youtube_description": "Doctor said: \"count sheep to fall asleep.\" Real ones hurt.\n3 fails later, still no brain cells 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #memesdaily #funnymemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Run Amok\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2ee50f9150bd720a6a55dd",
-     "message": "programmé pour 2026-12-28T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2ee50e20526577bb83779e",
-     "message": "programmé pour 2026-12-28T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2ee50e3b7750b7eab82a5d",
-     "message": "programmé pour 2026-12-28T00:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "The sheep was real 💀 #shorts",
    "valide_le": "2026-12-25T21:50:02.319496+00:00",
@@ -155,8 +133,8 @@
    "abandon": {
     "youtube": true
    },
-   "creneau": "2026-12-28T20:00:00+00:00",
-   "creneau_prevu": "2026-12-28T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T21:50:04.610505+00:00",
    "message_id": 25,
    "meta": {
@@ -168,25 +146,16 @@
     "titre": "Homework speedrun 💀 #shorts",
     "youtube_description": "Footsteps in the hallway. You have one second.\n4 fails later, still no brain cells 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #mobilegames #gamingcommunity\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2ee511b240e18b87acb53b",
-     "message": "programmé pour 2026-12-28T20:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2ee5101190b2fe84c234b6",
-     "message": "programmé pour 2026-12-28T20:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "Homework speedrun 💀 #shorts",
    "valide_le": "2026-12-25T21:50:04.610546+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP009.mp4"
   },
   "EP010": {
-   "creneau": "2026-12-29T00:00:00+00:00",
-   "creneau_prevu": "2026-12-29T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T22:00:11.386081+00:00",
    "message_id": 31,
    "meta": {
@@ -198,21 +167,8 @@
     "titre": "Why would you pick the BEES 💀 #shorts",
     "youtube_description": "Whoever plays the game in the ads has to be stopped.\nHe failed 4 times. 4. 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#shorts #funny #fail #animation #gamingmemes #funnyvideos\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Quirky Dog\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2ee77d1190b2fe84c2f719",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2ee7703b7750b7eab8e793",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2ee77c2b0a871074fd82da",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "Why would you pick the BEES 💀 #shorts",
    "valide_le": "2026-12-25T22:00:11.386115+00:00",
@@ -222,8 +178,8 @@
    "abandon": {
     "youtube": true
    },
-   "creneau": "2026-12-29T20:00:00+00:00",
-   "creneau_prevu": "2026-12-29T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T22:10:16.921758+00:00",
    "message_id": 36,
    "meta": {
@@ -235,25 +191,16 @@
     "titre": "Who put bananas there?! 💀 #shorts",
     "youtube_description": "Two banana peels. Zero brain cells.\nBro failed THIS 4 times 💀\n\nDescribe Kevin in one word 👇\n\n#shorts #funny #fail #animation #funnymemes #humor\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Spazzmatica Polka\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2ee9d020526577bb853c28",
-     "message": "programmé pour 2026-12-29T20:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2ee9d02b0a871074fe6677",
-     "message": "programmé pour 2026-12-29T20:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "Who put bananas there?! 💀 #shorts",
    "valide_le": "2026-12-25T22:10:16.921792+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP011.mp4"
   },
   "EP012": {
-   "creneau": "2026-12-30T00:00:00+00:00",
-   "creneau_prevu": "2026-12-30T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T22:10:18.939073+00:00",
    "message_id": 39,
    "meta": {
@@ -265,21 +212,8 @@
     "titre": "Only 1% can pass this level 💀 #shorts",
     "youtube_description": "You've seen this ad 4,000 times. Here's how it really ends.\n3 fails and he still blames the game 😭\n\nTag the friend who is 100% Kevin 😭\n\n#shorts #funny #fail #animation #gameplay #memesdaily\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2f05c7b240e18b87b7c183",
-     "message": "programmé pour 2026-12-30T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2f05c6b240e18b87b7c182",
-     "message": "programmé pour 2026-12-30T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2f05c72b0a871074079b27",
-     "message": "programmé pour 2026-12-30T00:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "Only 1% can pass this level 💀 #shorts",
    "valide_le": "2026-12-25T22:10:18.939108+00:00",
@@ -289,8 +223,8 @@
    "abandon": {
     "youtube": true
    },
-   "creneau": "2026-12-30T20:00:00+00:00",
-   "creneau_prevu": "2026-12-30T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T22:10:20.880218+00:00",
    "message_id": 42,
    "meta": {
@@ -302,25 +236,16 @@
     "titre": "He pressed it. Of course he did 💀 #shorts",
     "youtube_description": "Tell a human not to press a button. Watch what happens.\n4 fails. Zero lessons learned 💀\n\nWhat should Kevin lose to next? The dumbest idea gets made 👇\n\n#shorts #funny #fail #animation #cartoon #lol\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Amazing Plan\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b301f01eecc05c0d3a7352d",
-     "message": "programmé pour 2026-12-30T20:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b301f0008ffecf39e9cf232",
-     "message": "programmé pour 2026-12-30T20:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "He pressed it. Of course he did 💀 #shorts",
    "valide_le": "2026-12-25T22:10:20.880247+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP013.mp4"
   },
   "EP014": {
-   "creneau": "2026-12-31T00:00:00+00:00",
-   "creneau_prevu": "2026-12-31T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-25T22:10:22.554476+00:00",
    "message_id": 45,
    "meta": {
@@ -332,28 +257,16 @@
     "titre": "Lava or ice age 💀 #shorts",
     "youtube_description": "One millimeter to the left: Antarctica.\nHe failed 4 times. 4. 💀\n\nHot take: Kevin deserves it every single time. Change my mind 👇\n\n#shorts #funny #fail #animation #gamingcommunity #gamingmemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Merry Go\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b30574237f76de5f0b00fc8",
-     "message": "programmé pour 2026-12-31T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b305741b240e18b872ccef9",
-     "message": "programmé pour 2026-12-31T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b30574137f76de5f0b00fc7",
-     "message": "programmé pour 2026-12-31T00:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "Lava or ice age 💀 #shorts",
    "valide_le": "2026-12-25T22:10:22.554505+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP014.mp4"
   },
   "EP015": {
-   "creneau_prevu": "2026-12-31T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T01:19:57.101750+00:00",
    "message_id": 51,
    "meta": {
@@ -366,14 +279,15 @@
     "youtube_description": "The view is great. The ground is far.\nBro failed THIS 3 times 💀\n\nWhat's the dumbest way you ever got hurt? No judgment 😭\n\n#shorts #funny #fail #animation #humor #funnymemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "Everything for the likes 💀 #shorts",
    "valide_le": "2026-12-26T01:19:57.101784+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP015.mp4"
   },
   "EP016": {
-   "creneau_prevu": "2027-01-01T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T01:19:59.125491+00:00",
    "message_id": 54,
    "meta": {
@@ -386,14 +300,15 @@
     "youtube_description": "First time using deodorant. You can tell.\n4 fails later, still no brain cells 💀\n\nWhich fail hurt the most? Give me the number 👇\n\n#shorts #funny #fail #animation #gameplay #memesdaily\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Hall of the Mountain King\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "Wrong hole, Kevin 💀 #shorts",
    "valide_le": "2026-12-26T01:19:59.125525+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP016.mp4"
   },
   "EP017": {
-   "creneau_prevu": "2027-01-01T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T01:29:53.347358+00:00",
    "message_id": 58,
    "meta": {
@@ -406,14 +321,15 @@
     "youtube_description": "The question was simple: \"Did you fart in the elevator?\"\n4 fails and he still blames the game 😭\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #lol #cartoon\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Sneaky Adventure\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "The machine knows, Kevin 💀 #shorts",
    "valide_le": "2026-12-26T01:29:53.347392+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP017.mp4"
   },
   "EP018": {
-   "creneau_prevu": "2027-01-02T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T01:39:57.924209+00:00",
    "message_id": 62,
    "meta": {
@@ -426,14 +342,15 @@
     "youtube_description": "$200 shoes. Four minutes old.\nHe failed 5 times. 5. 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#shorts #funny #fail #animation #mobilegames #gamingcommunity\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Hidden Agenda\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "Brand new shoes, day one 💀 #shorts",
    "valide_le": "2026-12-26T01:39:57.924243+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP018.mp4"
   },
   "EP019": {
-   "creneau_prevu": "2027-01-02T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T01:40:00.009099+00:00",
    "message_id": 65,
    "meta": {
@@ -446,14 +363,15 @@
     "youtube_description": "No middleman. Just a chicken, a pan and bad timing.\n3 fails. His mom is watching 😭\n\nTag the friend who is 100% Kevin 😭\n\n#shorts #funny #fail #animation #funnymemes #funnyvideos\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "The freshest breakfast ever 💀 #shorts",
    "valide_le": "2026-12-26T01:40:00.009130+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP019.mp4"
   },
   "EP020": {
-   "creneau_prevu": "2027-01-03T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T23:09:39.142978+00:00",
    "message_id": 70,
    "meta": {
@@ -466,14 +384,15 @@
     "youtube_description": "Green slope, they said. For beginners, they said.\nBro failed THIS 4 times 💀\n\nDescribe Kevin in one word 👇\n\n#shorts #funny #fail #animation #gamingmemes #gameplay\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Super Circus\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "The tree had the right of way 💀 #shorts",
    "valide_le": "2026-12-26T23:09:39.143010+00:00",
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP020.mp4"
   },
   "EP021": {
-   "creneau_prevu": "2027-01-03T20:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T23:09:41.222717+00:00",
    "message_id": 73,
    "meta": {
@@ -486,7 +405,7 @@
     "youtube_description": "Whoever designed this playground hates kids. And Kevin.\n4 fails. Zero lessons learned 💀\n\nWhat's the dumbest way you ever got hurt? No judgment 😭\n\n#shorts #funny #fail #animation #lol #humor\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"The Builder\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
-   "statut": "valide",
+   "statut": "refuse",
    "test": false,
    "titre": "Who puts a cactus there?! 💀 #shorts",
    "valide_le": "2026-12-26T23:09:41.222751+00:00",
