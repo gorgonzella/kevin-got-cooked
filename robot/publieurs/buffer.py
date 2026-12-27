@@ -41,6 +41,10 @@ M_CREER = """mutation Creer($input: CreatePostInput!) {
   }
 }"""
 
+M_SUPPRIMER = """mutation Supprimer($input: DeletePostInput!) {
+  deletePost(input: $input) { __typename ... on DeletePostSuccess { id } }
+}"""
+
 
 class PublieurBuffer(Publieur):
     nom = "buffer"
@@ -197,3 +201,9 @@ class PublieurBuffer(Publieur):
                 posts.append({"id": n["id"], "texte": (n.get("text") or "")[:80], "date": due, "mesures": mesures})
             resultat[service] = {"posts": posts}
         return resultat
+
+    def supprimer(self, id_distant: str) -> None:
+        """Retire un post programmé de Buffer (ne touche pas une vidéo déjà publiée sur le réseau)."""
+        res = self.gql(M_SUPPRIMER, {"input": {"id": id_distant}}, tentatives=1)["deletePost"]
+        if res.get("__typename") != "DeletePostSuccess":
+            raise ErreurPublication(f"Buffer n'a pas supprimé le post {id_distant} : {res}", temporaire=False)

@@ -24,6 +24,7 @@ validation:
 
 publication:
   plateformes: ["tiktok", "youtube", "instagram"]
+  file_a_vider: [EP006, EP007, EP009, EP010, EP011, EP012, EP013, EP014, EP015, EP016, EP017, EP018, EP019, EP020, EP021]   # ancien format (plus de 20 s, sans bannière), remplacé le 27/12
   youtube_creneaux: ["01:00"]      # YouTube n accepte qu une vidéo par jour via Buffer (vu sur Crossover) : on garde le meilleur créneau
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
   limite_file_par_canal: 10

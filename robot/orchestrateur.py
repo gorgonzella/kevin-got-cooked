@@ -517,6 +517,30 @@ class Orchestrateur:
             log.error("Étape « %s » en échec : %s", nom, self.secrets.masquer(traceback.format_exc()))
             self.alerter(f"etape-{nom}", f"Étape « {nom} » : {exc.__class__.__name__} : {exc}")
 
+    def vider_file(self) -> None:
+        """Annule les vidéos listées dans config.yaml (publication.file_a_vider) : posts Buffer retirés, créneaux libérés.
+        Seulement ce qui n'est pas encore sorti ; les fichiers restent dans la release le temps habituel."""
+        for cle in self.conf["publication"].get("file_a_vider") or []:
+            f = self.etat.episodes.get(cle)
+            if not f or f["statut"] not in (ENVOYE, VALIDE, PROGRAMME):
+                continue
+            if f.get("creneau") and datetime.fromisoformat(f["creneau"]) < self.maintenant() + timedelta(minutes=10):
+                continue
+            try:
+                for plat in list(f.get("programme") or {}):
+                    self.publieurs[plat].supprimer(f["programme"][plat]["id"])
+                    f["programme"].pop(plat)
+                    self.etat.sauvegarder()
+                if (f.get("story") or {}).get("id"):
+                    self.publieurs["instagram"].supprimer(f["story"]["id"])
+                    f.pop("story")
+            except ErreurPublication as exc:            # le reste sera retiré au passage suivant
+                self.alerter(f"vider-{cle}", f"{cle} : retrait de Buffer impossible : {exc}")
+                continue
+            f["statut"], f["creneau"], f["creneau_prevu"] = REFUSE, None, None
+            log.info("%s retirée de la file", cle)
+            self.etat.sauvegarder()
+
     def replanifier(self) -> None:
         """Déplace dans Buffer les posts déjà programmés d'un épisode qui porte « replanifier_vers » (Kevin Got Cooked, 21/11)."""
         m_edit = """mutation Edit($input: EditPostInput!) { editPost(input: $input) { __typename
@@ -559,6 +583,7 @@ class Orchestrateur:
             raise SystemExit("Secrets manquants : " + ", ".join(manquants))
         for nom, fn in (("replanification", self.replanifier),
                         ("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
+                        ("file à vider", self.vider_file),
                         ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
                         ("publication", self.publier_valides), ("miniatures YouTube", self.miniatures_youtube),
                         ("ménage", self.menage)):
