@@ -25,7 +25,8 @@
   "stock-bas": "2026-12-27T03:48:17.286706+00:00",
   "story-EP022": "2026-12-27T17:47:01.672761+00:00",
   "story-EP023": "2026-12-27T21:09:42.044959+00:00",
-  "story-EP024": "2026-12-28T19:06:51.996557+00:00"
+  "story-EP024": "2026-12-28T19:06:51.996557+00:00",
+  "story-EP025": "2026-12-28T21:09:40.921653+00:00"
  },
  "correctif_instagram": 1,
  "diag_telegram": {
@@ -580,6 +581,7 @@
     "youtube": 3
    },
    "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Wrong tooth, doctor 💀 #shorts",
    "valide_le": "2026-12-27T03:50:14.854407+00:00",
