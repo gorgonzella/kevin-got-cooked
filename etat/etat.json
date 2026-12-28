@@ -523,12 +523,21 @@
     "titre": "Kevin forgot how parachutes work 💀 #shorts",
     "youtube_description": "Too early is bad. Too late is worse.\nBro failed THIS 2 times 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #gamingmemes #cartoon\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Hyperfun\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b31a8c0d04507edc8ade0b5",
+     "message": "programmé pour 2026-12-28T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b31a8c0cd21efd262ce180c",
+     "message": "programmé pour 2026-12-28T20:00:00.000Z"
+    }
+   },
    "refus": {
     "instagram": 0,
     "tiktok": 0
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Kevin forgot how parachutes work 💀 #shorts",
    "valide_le": "2026-12-27T03:50:12.620139+00:00",
@@ -551,13 +560,22 @@
     "titre": "Wrong tooth, doctor 💀 #shorts",
     "youtube_description": "There's only one rotten tooth. ONE.\n3 fails later, still no brain cells 💀\n\nHot take: Kevin deserves it every single time. Change my mind 👇\n\n#shorts #funny #fail #animation #humor #funnymemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Investigations\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b31a8c2da623337d25c6247",
+     "message": "programmé pour 2026-12-29T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b31a8c1463a1e36789fa5ab",
+     "message": "programmé pour 2026-12-29T00:00:00.000Z"
+    }
+   },
    "refus": {
     "instagram": 0,
     "tiktok": 0,
     "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Wrong tooth, doctor 💀 #shorts",
    "valide_le": "2026-12-27T03:50:14.854407+00:00",
@@ -720,6 +738,7 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP030.mp4"
   },
   "EP031": {
+   "creneau": "2027-01-01T00:00:00+00:00",
    "creneau_prevu": "2027-01-01T00:00:00+00:00",
    "envoye_le": "2026-12-27T03:50:25.930391+00:00",
    "message_id": 160,
@@ -732,7 +751,12 @@
     "titre": "Romantic dinner with a goat 💀 #shorts",
     "youtube_description": "Candles. Violins. One spaghetti. One goat.\nHe failed 3 times. 3. 💀\n\nWhat should Kevin lose to next? The dumbest idea gets made 👇\n\n#shorts #funny #fail #animation #gameplay #funnymemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Spazzmatica Polka\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "youtube": {
+     "id": "6b31a8c4d04507edc8ade0c2",
+     "message": "programmé pour 2027-01-01T00:00:00.000Z"
+    }
+   },
    "statut": "valide",
    "test": false,
    "titre": "Romantic dinner with a goat 💀 #shorts",
