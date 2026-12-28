@@ -4,8 +4,8 @@
   "abandon-EP025-youtube": "2026-12-27T04:09:41.014980+00:00",
   "abandon-EP027-youtube": "2026-12-27T04:09:42.636228+00:00",
   "abandon-EP029-youtube": "2026-12-27T04:09:44.231062+00:00",
-  "file-instagram": "2026-12-27T20:36:08.347625+00:00",
-  "file-tiktok": "2026-12-27T20:36:08.063430+00:00",
+  "file-instagram": "2026-12-28T20:36:00.186506+00:00",
+  "file-tiktok": "2026-12-28T20:35:59.893707+00:00",
   "pub-EP023-youtube": "2026-12-27T03:50:39.969793+00:00",
   "pub-EP024-instagram": "2026-12-27T10:18:18.383969+00:00",
   "pub-EP024-tiktok": "2026-12-27T10:14:17.903859+00:00",
@@ -677,12 +677,21 @@
     "titre": "The seagull wants your ice cream 💀 #shorts",
     "youtube_description": "$9 ice cream. One seagull with no morals.\n3 fails and he still blames the game 😭\n\nDescribe Kevin in one word 👇\n\n#shorts #funny #fail #animation #gamingmemes #funnyvideos\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b32c82d308dc3a0c6449165",
+     "message": "programmé pour 2026-12-30T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b32c82c308dc3a0c6449089",
+     "message": "programmé pour 2026-12-30T20:00:00.000Z"
+    }
+   },
    "refus": {
     "instagram": 0,
     "tiktok": 0
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The seagull wants your ice cream 💀 #shorts",
    "valide_le": "2026-12-27T03:50:20.557198+00:00",
@@ -705,13 +714,22 @@
     "titre": "She crawled out of the TV 💀 #shorts",
     "youtube_description": "Seven days? She came in seven seconds.\n3 fails later, still no brain cells 💀\n\nWhich fail hurt the most? Give me the number 👇\n\n#shorts #funny #fail #animation #memesdaily #humor\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b32c82f61da62bb5d30705d",
+     "message": "programmé pour 2026-12-31T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b32c82efc98c3714250ee67",
+     "message": "programmé pour 2026-12-31T00:00:00.000Z"
+    }
+   },
    "refus": {
     "instagram": 0,
     "tiktok": 0,
     "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "She crawled out of the TV 💀 #shorts",
    "valide_le": "2026-12-27T03:50:22.251743+00:00",
@@ -776,6 +794,10 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP031.mp4"
   },
   "EP032": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-01T20:00:00+00:00",
    "creneau_prevu": "2027-01-01T20:00:00+00:00",
    "envoye_le": "2026-12-27T03:50:28.231278+00:00",
    "message_id": 163,
