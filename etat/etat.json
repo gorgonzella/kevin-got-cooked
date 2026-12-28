@@ -15,11 +15,15 @@
   "pub-EP026-instagram": "2026-12-27T10:04:00.016619+00:00",
   "pub-EP026-tiktok": "2026-12-27T09:59:59.648712+00:00",
   "pub-EP027-youtube": "2026-12-27T03:50:43.492492+00:00",
-  "pub-EP028-instagram": "2026-12-27T09:35:41.026534+00:00",
-  "pub-EP028-tiktok": "2026-12-27T09:33:40.527640+00:00",
-  "pub-EP029-instagram": "2026-12-27T09:39:42.048158+00:00",
-  "pub-EP029-tiktok": "2026-12-27T09:37:41.536612+00:00",
+  "pub-EP028-instagram": "2026-12-28T04:53:41.471345+00:00",
+  "pub-EP028-tiktok": "2026-12-28T04:51:40.786698+00:00",
+  "pub-EP029-instagram": "2026-12-28T04:57:42.913278+00:00",
+  "pub-EP029-tiktok": "2026-12-28T04:55:42.168345+00:00",
   "pub-EP029-youtube": "2026-12-27T03:50:44.670151+00:00",
+  "pub-EP030-instagram": "2026-12-28T05:01:45.346477+00:00",
+  "pub-EP030-tiktok": "2026-12-28T04:59:43.634248+00:00",
+  "pub-EP031-instagram": "2026-12-28T05:05:46.827272+00:00",
+  "pub-EP031-tiktok": "2026-12-28T05:03:46.070570+00:00",
   "stock-bas": "2026-12-27T03:48:17.286706+00:00",
   "story-EP022": "2026-12-27T17:47:01.672761+00:00",
   "story-EP023": "2026-12-27T21:09:42.044959+00:00"
@@ -731,6 +735,10 @@
     "youtube_description": "His best friend handed him the can. With a smile.\nBro failed THIS 2 times 💀\n\nTag the friend who is 100% Kevin 😭\n\n#shorts #funny #fail #animation #cartoon #lol\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Quirky Dog\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
    "programme": {},
+   "refus": {
+    "instagram": 0,
+    "tiktok": 0
+   },
    "statut": "valide",
    "test": false,
    "titre": "Do NOT open that can 💀 #shorts",
@@ -756,6 +764,10 @@
      "id": "6b31a8c4d04507edc8ade0c2",
      "message": "programmé pour 2027-01-01T00:00:00.000Z"
     }
+   },
+   "refus": {
+    "instagram": 0,
+    "tiktok": 0
    },
    "statut": "valide",
    "test": false,
