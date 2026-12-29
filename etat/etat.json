@@ -835,8 +835,17 @@
     "titre": "Count your toes, Kevin 💀 #shorts",
     "youtube_description": "Sun. Sea. A donut float. And a fin.\n3 fails. His mom is watching 😭\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #mobilegames #gamingcommunity\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b33fc13ee76f8b08e1576fc",
+     "message": "programmé pour 2027-01-01T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33fc13ee76f8b08e1576fa",
+     "message": "programmé pour 2027-01-01T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Count your toes, Kevin 💀 #shorts",
    "valide_le": "2026-12-27T03:50:28.231310+00:00",
@@ -859,11 +868,20 @@
     "titre": "He pushed a penguin 💀 #shorts",
     "youtube_description": "He had no reason to do it. He just wanted to.\n3 fails. Zero lessons learned 💀\n\nGive Kevin one piece of advice. He won't listen 👇\n\n#shorts #funny #fail #animation #memesdaily #funnyvideos\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Amazing Plan\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b33fc1583506ddadddd06d0",
+     "message": "programmé pour 2027-01-02T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33fc15ee76f8b08e15770e",
+     "message": "programmé pour 2027-01-02T00:00:00.000Z"
+    }
+   },
    "refus": {
     "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "He pushed a penguin 💀 #shorts",
    "valide_le": "2026-12-27T03:50:30.192047+00:00",
