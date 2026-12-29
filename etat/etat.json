@@ -888,6 +888,10 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP033.mp4"
   },
   "EP034": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-02T20:00:00+00:00",
    "creneau_prevu": "2027-01-02T20:00:00+00:00",
    "envoye_le": "2026-12-27T03:50:32.089755+00:00",
    "message_id": 169,
@@ -900,8 +904,17 @@
     "titre": "Save the last 3 hairs 💀 #shorts",
     "youtube_description": "He has three hairs. He'd like to keep them.\nBro failed THIS 3 times 💀\n\nWhat's the dumbest way you ever got hurt? No judgment 😭\n\n#shorts #funny #fail #animation #humor #gamingmemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Merry Go\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b341380131484acae2550b4",
+     "message": "programmé pour 2027-01-02T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b34137f83506ddadde72430",
+     "message": "programmé pour 2027-01-02T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Save the last 3 hairs 💀 #shorts",
    "valide_le": "2026-12-27T03:50:32.089788+00:00",
