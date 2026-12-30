@@ -967,6 +967,10 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP035.mp4"
   },
   "EP036": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-03T20:00:00+00:00",
    "creneau_prevu": "2027-01-03T20:00:00+00:00",
    "envoye_le": "2026-12-27T03:50:35.570232+00:00",
    "message_id": 175,
@@ -979,8 +983,17 @@
     "titre": "5 more minutes 💀 #shorts",
     "youtube_description": "Monday, 6:00 AM. The clock knows.\n3 fails and he still blames the game 😭\n\nHot take: Kevin deserves it every single time. Change my mind 👇\n\n#shorts #funny #fail #animation #gamingcommunity #cartoon\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Hall of the Mountain King\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b356500efeef029ca3ce0d9",
+     "message": "programmé pour 2027-01-03T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3564ff2d966fc1e3cd3dd6",
+     "message": "programmé pour 2027-01-03T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "5 more minutes 💀 #shorts",
    "valide_le": "2026-12-27T03:50:35.570259+00:00",
