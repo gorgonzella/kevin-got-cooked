@@ -663,7 +663,7 @@
     "tiktok": 0,
     "youtube": 3
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b341f7e83506ddaddece03b",
     "message": "programmé pour 2026-12-30T01:00:00.000Z"
@@ -950,7 +950,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
