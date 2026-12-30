@@ -24,6 +24,7 @@
   "pub-EP030-instagram": "2026-12-28T19:30:57.049236+00:00",
   "pub-EP030-tiktok": "2026-12-28T19:26:56.188263+00:00",
   "pub-EP033-youtube": "2026-12-29T03:32:39.733543+00:00",
+  "pub-EP035-youtube": "2026-12-30T00:27:45.910297+00:00",
   "stock-bas": "2026-12-27T03:48:17.286706+00:00",
   "story-EP022": "2026-12-27T17:47:01.672761+00:00",
   "story-EP023": "2026-12-27T21:09:42.044959+00:00",
@@ -925,6 +926,7 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP034.mp4"
   },
   "EP035": {
+   "creneau": "2027-01-03T00:00:00+00:00",
    "creneau_prevu": "2027-01-03T00:00:00+00:00",
    "envoye_le": "2026-12-27T03:50:33.904121+00:00",
    "message_id": 172,
@@ -937,7 +939,19 @@
     "titre": "Hot potato, but it is a bomb 💀 #shorts",
     "youtube_description": "\"Here, hold this.\" - Kevin, best friend since 2009.\nHe failed 3 times. 3. 💀\n\nDescribe Kevin in one word 👇\n\n#shorts #funny #fail #animation #funnymemes #gameplay\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b34500257756705bf831f7e",
+     "message": "programmé pour 2027-01-03T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b34500183506ddadd00b880",
+     "message": "programmé pour 2027-01-03T00:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Hot potato, but it is a bomb 💀 #shorts",
