@@ -1046,6 +1046,10 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP037.mp4"
   },
   "EP038": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-04T20:00:00+00:00",
    "creneau_prevu": "2027-01-04T20:00:00+00:00",
    "envoye_le": "2026-12-27T23:05:12.897844+00:00",
    "message_id": 237,
@@ -1058,8 +1062,17 @@
     "titre": "Aliens wanted Kevin. He gave them a cow 💀 #shorts",
     "youtube_description": "They came 40 light-years for intelligent life. They found Kevin.\n3 fails. Zero lessons learned 💀\n\nWhat job should Kevin never be allowed to do? 👇\n\n#shorts #funny #fail #animation #funnyvideos #gamingmemes\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Hidden Agenda\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b36b680897ea2906641cb51",
+     "message": "programmé pour 2027-01-04T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b36b680897ea2906641cb50",
+     "message": "programmé pour 2027-01-04T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Aliens wanted Kevin. He gave them a cow 💀 #shorts",
    "valide_le": "2026-12-27T23:05:12.897876+00:00",
