@@ -1125,6 +1125,10 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP039.mp4"
   },
   "EP040": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-05T20:00:00+00:00",
    "creneau_prevu": "2027-01-05T20:00:00+00:00",
    "envoye_le": "2026-12-28T23:09:40.818641+00:00",
    "message_id": 288,
@@ -1137,8 +1141,17 @@
     "titre": "Cut the GREEN wire, Kevin 💀 #shorts",
     "youtube_description": "\"Cut the green one.\" \"Which green one?\" \"THE GREEN ONE.\"\nHe failed 3 times. 3. 💀\n\nWhat's the dumbest way you ever got hurt? No judgment 😭\n\n#shorts #funny #fail #animation #cartoon #gameplay\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Super Circus\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b3808005871fb99d59aefae",
+     "message": "programmé pour 2027-01-05T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3807ff5491fab35054dfe4",
+     "message": "programmé pour 2027-01-05T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Cut the GREEN wire, Kevin 💀 #shorts",
    "valide_le": "2026-12-28T23:09:40.818677+00:00",
