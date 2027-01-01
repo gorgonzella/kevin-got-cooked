@@ -751,6 +751,16 @@
     "tiktok": 0,
     "youtube": 3
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/Dhl5k_6BhIO/",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@kevingotcooked6/video/7725252291158166790",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
+    }
+   },
    "statut": "publie",
    "story": {
     "id": "6b3571cfefeef029ca42ade1",
@@ -791,6 +801,16 @@
    "refus": {
     "instagram": 0,
     "tiktok": 0
+   },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhoDMIEKagy/",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@kevingotcooked6/video/7725561592535960838",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
+    }
    },
    "statut": "publie",
    "story": {
@@ -834,6 +854,16 @@
     "instagram": 0,
     "tiktok": 0
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhoeYmDS4dW/",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@kevingotcooked6/video/7725623307793353992",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
+    }
+   },
    "statut": "publie",
    "story": {
     "id": "6b36c4912d966fc1e366ee9b",
@@ -869,6 +899,16 @@
     "tiktok": {
      "id": "6b33fc13ee76f8b08e1576fa",
      "message": "programmé pour 2027-01-01T20:00:00.000Z"
+    }
+   },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhqnwU0OsGa/",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@kevingotcooked6/video/7725932757091618066",
+     "ok": "2027-01-01T21:47:08.636148+00:00"
     }
    },
    "statut": "programme",
@@ -1284,5 +1324,9 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [],
+ "sorties_lues": {
+  "instagram": "2027-01-01T21:47:08.636148+00:00",
+  "tiktok": "2027-01-01T21:47:08.636148+00:00"
+ }
 }
