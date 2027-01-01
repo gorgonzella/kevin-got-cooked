@@ -28,6 +28,7 @@
   "pub-EP033-youtube": "2026-12-29T03:32:39.733543+00:00",
   "pub-EP035-youtube": "2026-12-30T00:27:45.910297+00:00",
   "pub-EP037-youtube": "2026-12-31T00:09:36.563015+00:00",
+  "pub-EP039-youtube": "2027-01-01T00:09:38.126083+00:00",
   "stock-bas": "2026-12-27T03:48:17.286706+00:00",
   "story-EP022": "2026-12-27T17:47:01.672761+00:00",
   "story-EP023": "2026-12-27T21:09:42.044959+00:00",
@@ -1083,6 +1084,7 @@
    "video_url": "https://github.com/gorgonzella/kevin-got-cooked/releases/download/videos/EP038.mp4"
   },
   "EP039": {
+   "creneau": "2027-01-05T00:00:00+00:00",
    "creneau_prevu": "2027-01-05T00:00:00+00:00",
    "envoye_le": "2026-12-28T23:09:38.630223+00:00",
    "message_id": 285,
@@ -1095,7 +1097,19 @@
     "titre": "Mom never misses 💀 #shorts",
     "youtube_description": "Range: unlimited. Accuracy: 100%. Mercy: none.\n3 fails. His mom is watching 😭\n\nTag the friend who is 100% Kevin 😭\n\n#shorts #funny #fail #animation #humor #lol\n\nFollow Kevin everywhere:\nTikTok: https://www.tiktok.com/@kevingotcooked6\nInstagram: https://www.instagram.com/kevingotcooked/\n\nMusic: \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b36eec2392b2fb2d36b4bb2",
+     "message": "programmé pour 2027-01-05T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b36eec17dc5efb273f267c5",
+     "message": "programmé pour 2027-01-05T00:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Mom never misses 💀 #shorts",
