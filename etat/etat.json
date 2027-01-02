@@ -953,6 +953,16 @@
    "refus": {
     "youtube": 3
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhrDJOvBjau/",
+     "ok": "2027-01-02T00:39:37.934279+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@kevingotcooked6/video/7725994324860734721",
+     "ok": "2027-01-02T00:39:37.934279+00:00"
+    }
+   },
    "statut": "programme",
    "story": {
     "id": "6b38161357624d7ef7f6d5cc",
@@ -1384,7 +1394,7 @@
  "pause": false,
  "relais_a_confirmer": [],
  "sorties_lues": {
-  "instagram": "2027-01-01T21:47:08.636148+00:00",
-  "tiktok": "2027-01-01T21:47:08.636148+00:00"
+  "instagram": "2027-01-02T00:39:37.934279+00:00",
+  "tiktok": "2027-01-02T00:39:37.934279+00:00"
  }
 }
